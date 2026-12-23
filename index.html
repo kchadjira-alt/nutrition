@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>Power Lotfi Nutrition DZ | متجر التغذية الرياضية</title>
+<meta name="description" content="Power Lotfi Nutrition DZ : protéines, créatine, vitamines et nutrition sportive pour l’Algérie. متجر التغذية الرياضية والمكملات الغذائية.">
+<meta property="og:title" content="Power Lotfi Nutrition DZ"><meta property="og:description" content="Nutrition sportive et compléments pour la musculation en Algérie. التغذية الرياضية والمكملات."><meta property="og:type" content="website">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<style>
+:root{--bg:#0b0b0c;--card:#17171a;--line:#2a2a2f;--red:#e10600;--red2:#ff2a22;--tx:#fff;--mut:#a5a5ad;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}html{scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;line-height:1.5}
+a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit;color:inherit}
+.wrap{max-width:1100px;margin:auto;padding:0 16px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:#000d;backdrop-filter:blur(8px);border-bottom:2px solid var(--red)}
+.bar{display:flex;align-items:center;gap:10px;padding:10px 0;flex-wrap:wrap}
+.logo{font-weight:900;font-size:18px;letter-spacing:.5px}.logo b{color:var(--red)}
+nav{display:flex;gap:14px;margin-inline-start:auto;align-items:center;flex-wrap:wrap}
+nav a{color:#ddd;font-size:14px}nav a:hover{color:var(--red2)}
+.btn{background:var(--red);border:0;border-radius:8px;padding:9px 16px;font-weight:700;cursor:pointer;display:inline-block;text-align:center}
+.btn:hover{background:var(--red2)}.btn.ghost{background:none;border:1px solid var(--line)}.btn.wa{background:#1fa855}.btn:disabled{opacity:.4;cursor:not-allowed}
+.notice{background:var(--red);font-size:13px;text-align:center;padding:6px 10px;font-weight:600}
+.hero{padding:44px 0;background:radial-gradient(circle at 80% 0,#e1060055,transparent 55%),#000;border-bottom:1px solid var(--line)}
+.hero h1{font-size:clamp(26px,6vw,46px);margin:0 0 10px;line-height:1.15}.hero h1 span{color:var(--red)}
+.hero p{color:var(--mut);max-width:560px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px}
+.cats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:22px 0}
+.cat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px;text-align:center;font-weight:700}
+.cat:hover{border-color:var(--red)}.cat i{display:block;font-size:30px;font-style:normal}
+h2{margin:28px 0 12px;font-size:22px;border-inline-start:4px solid var(--red);padding-inline-start:10px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.img{aspect-ratio:1;display:grid;place-items:center;font-size:60px;background:linear-gradient(135deg,#222,#000 70%);position:relative;overflow:hidden}
+.img img{width:100%;height:100%;object-fit:cover}
+.tag{position:absolute;top:8px;inset-inline-start:8px;background:var(--red);font-size:11px;padding:2px 8px;border-radius:20px;font-weight:700}
+.info{padding:12px;display:flex;flex-direction:column;gap:6px;flex:1}
+.price{font-weight:800;color:#fff}.old{color:var(--mut);text-decoration:line-through;font-size:13px;margin-inline-start:6px}
+.mut{color:var(--mut);font-size:13px}.ok{color:#3ddc84}.no{color:var(--red2)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+@media(max-width:700px){.two{grid-template-columns:1fr}}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
+input,select,textarea{width:100%;background:#0e0e10;border:1px solid var(--line);border-radius:8px;padding:9px;margin:4px 0 10px}
+label{font-size:13px;color:var(--mut)}
+table{width:100%;border-collapse:collapse;font-size:14px}th,td{padding:8px;border-bottom:1px solid var(--line);text-align:start}
+.scroll{overflow-x:auto}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap;justify-content:space-between}
+.qty button{width:28px;height:28px;border-radius:6px;border:1px solid var(--line);background:none;cursor:pointer}
+footer{margin-top:40px;border-top:1px solid var(--line);padding:24px 0;color:var(--mut);font-size:13px;text-align:center}
+.fab{position:fixed;bottom:calc(16px + env(safe-area-inset-bottom,0px));inset-inline-end:16px;background:#1fa855;border-radius:50px;padding:12px 18px;font-weight:700;z-index:6;box-shadow:0 4px 14px #0008}
+.tabs{display:flex;gap:8px;margin-bottom:14px;flex-wrap:wrap}.tabs .btn.on{background:var(--red)}.tabs .btn:not(.on){background:none;border:1px solid var(--line)}
+.toast{position:fixed;top:calc(70px + env(safe-area-inset-top,0px));left:0;right:0;margin:auto;width:max-content;max-width:90%;background:#fff;color:#000;padding:10px 16px;border-radius:8px;font-weight:700;z-index:9;box-shadow:0 4px 14px #0008}
+</style>
+</head>
+<body>
+<div class="notice" id="demo"></div>
+<header><div class="wrap bar">
+<a href="#home" class="logo">POWER <b>LOTFI</b> NUTRITION DZ</a>
+<nav><a href="#home" data-t="home"></a><a href="#shop" data-t="shop"></a><a href="#cart"><span data-t="cart"></span> (<span id="cc">0</span>)</a><button class="btn ghost" id="lg"></button></nav>
+</div></header>
+<main class="wrap" id="app"></main>
+<a class="fab" id="wa" target="_blank" rel="noopener">WhatsApp</a>
+<footer><div class="wrap"><p><b>POWER LOTFI NUTRITION DZ</b></p><p><a href="#home" data-t="home"></a> · <a href="#shop" data-t="shop"></a> · <a href="#cart" data-t="cart"></a> · <a href="#admin" data-t="admin"></a></p><p class="mut" id="fcod"></p><p data-t="foot"></p></div></footer>
+<script>
+const SUPA_URL="https://dejpfspyxwvojfmiacll.supabase.co",SUPA_KEY="sb_publishable_FQmt6srI9KoLzMPXut3UyA_X1q5hPgR";let JWT=null;
+const API=async(p,o={})=>{const r=await fetch(SUPA_URL+p,{...o,headers:{apikey:SUPA_KEY,...(JWT?{Authorization:"Bearer "+JWT}:{}),"Content-Type":"application/json",Prefer:"return=representation",...(o.headers||{})}});const x=await r.text();if(!r.ok){let m=x;try{m=JSON.parse(x).message||x}catch(e){}throw new Error(m)}return x?JSON.parse(x):null};
+const mapP=r=>({id:r.id,cat:r.cat,ar:r.name_ar,fr:r.name_fr,dar:r.desc_ar||"",dfr:r.desc_fr||"",price:r.price,old:r.old_price||0,stock:r.stock,photo:r.photo,brand:r.brand||"",opts:r.options||""});
+const COL={fr:"name_fr",ar:"name_ar",cat:"cat",price:"price",old:"old_price",stock:"stock",photo:"photo",brand:"brand",opts:"options",dfr:"desc_fr",dar:"desc_ar"};
+const T={ar:{home:"الرئيسية",shop:"المتجر",cart:"السلة",admin:"لوحة التحكم",foot:"© Power Lotfi Nutrition DZ — الجزائر",
+demo:"⚠ نسخة تجريبية: المنتجات والأسعار للعرض فقط ولا يوجد بيع فعلي حالياً",
+h1:"قوّتك تبدأ من <span>التغذية الصحيحة</span>",hp:"بروتين، كرياتين، فيتامينات وتغذية رياضية لعشاق كمال الأجسام في الجزائر.",
+cats:"التصنيفات",offers:"العروض",all:"الكل",protein:"البروتين",creatine:"الكرياتين",vitamins:"الفيتامينات",sport:"التغذية الرياضية",
+add:"أضف إلى السلة",view:"التفاصيل",out:"نفد المخزون",inst:"متوفر (تجريبي)",stock:"المخزون",dzd:"دج",offer:"عرض",
+empty:"السلة فارغة",total:"المجموع",ship:"التوصيل",free:"مجاني",grand:"الإجمالي",checkout:"إتمام الطلب",name:"الاسم الكامل",phone:"رقم الهاتف",
+wil:"الولاية",addr:"العنوان",choose:"اختر الولاية",send:"إرسال الطلب عبر واتساب",off:"الطلبات معطّلة حالياً (نسخة تجريبية). يمكن تفعيلها من لوحة التحكم.",
+fill:"يرجى ملء كل الحقول",done:"تم حفظ الطلب",back:"رجوع",rm:"حذف",login:"دخول",pass:"كلمة المرور",
+prods:"المنتجات",orders:"الطلبات",sets:"الإعدادات",save:"حفظ",newp:"منتج جديد",del:"حذف",price:"السعر",old:"السعر القديم",img:"صورة",
+setwa:"رقم واتساب (بصيغة 213XXXXXXXXX)",fee:"سعر التوصيل (دج)",thr:"حد التوصيل المجاني (دج)",en:"تفعيل الطلبات",pw:"كلمة مرور جديدة",
+warn:"ملاحظة: التعديلات تُحفظ في هذا المتصفح فقط (نسخة تجريبية بلا خادم). لنشر التعديلات للزوار يلزم ربط قاعدة بيانات مجانية لاحقاً.",
+noord:"لا طلبات",wmsg:"مرحباً، أريد الاستفسار عن منتجاتكم"},
+fr:{home:"Accueil",shop:"Boutique",cart:"Panier",admin:"Tableau de bord",foot:"© Power Lotfi Nutrition DZ — Algérie",
+demo:"⚠ Version de démonstration : produits et prix fictifs, aucune vente réelle pour le moment",
+h1:"Votre force commence par <span>la bonne nutrition</span>",hp:"Protéines, créatine, vitamines et nutrition sportive pour les passionnés de musculation en Algérie.",
+cats:"Catégories",offers:"Offres",all:"Tout",protein:"Protéines",creatine:"Créatine",vitamins:"Vitamines",sport:"Nutrition sportive",
+add:"Ajouter au panier",view:"Détails",out:"Rupture de stock",inst:"Disponible (démo)",stock:"Stock",dzd:"DA",offer:"Promo",
+empty:"Panier vide",total:"Sous-total",ship:"Livraison",free:"Gratuite",grand:"Total",checkout:"Valider la commande",name:"Nom complet",phone:"Téléphone",
+wil:"Wilaya",addr:"Adresse",choose:"Choisir la wilaya",send:"Envoyer la commande via WhatsApp",off:"Les commandes sont désactivées (démo). Activez-les depuis le tableau de bord.",
+fill:"Veuillez remplir tous les champs",done:"Commande enregistrée",back:"Retour",rm:"Retirer",login:"Connexion",pass:"Mot de passe",
+prods:"Produits",orders:"Commandes",sets:"Réglages",save:"Enregistrer",newp:"Nouveau produit",del:"Supprimer",price:"Prix",old:"Ancien prix",img:"Image",
+setwa:"Numéro WhatsApp (format 213XXXXXXXXX)",fee:"Frais de livraison (DA)",thr:"Livraison gratuite dès (DA)",en:"Activer les commandes",pw:"Nouveau mot de passe",
+warn:"Note : les modifications sont enregistrées dans ce navigateur uniquement (démo sans serveur). Pour les publier aux visiteurs, une base de données gratuite sera à connecter ensuite.",
+noord:"Aucune commande",wmsg:"Bonjour, je souhaite des informations sur vos produits"}};
+const CATS={whey:"🥤",creatine:"⚡",gainer:"💪",amino:"🧬",vitamins:"💊",preworkout:"🔥",accessories:"🎒"};
+Object.assign(T.ar,{h1:"<span>FUEL</span> YOUR PERFORMANCE",hp:"متجر التغذية الرياضية ومكملات كمال الأجسام في الجزائر. اختر منتجاتك، أرسل طلبك، والدفع عند الاستلام.",shopnow:"تسوّق الآن",
+whey:"واي بروتين",creatine:"الكرياتين",gainer:"زيادة الوزن (Mass Gainers)",amino:"الأحماض الأمينية",vitamins:"الفيتامينات والمعادن",preworkout:"ما قبل التمرين",accessories:"إكسسوارات رياضية",
+best:"الأكثر طلباً (عيّنات)",search:"ابحث عن منتج أو ماركة",sn:"الأحدث",sa:"السعر: الأقل أولاً",sd:"السعر: الأعلى أولاً",none:"لا توجد منتجات",opt:"النكهة / الحجم",commune:"البلدية",
+why:"لماذا نحن",w1:"الدفع عند الاستلام",w1d:"لا دفع إلكتروني: تدفع عند استلام طلبك.",w2:"طلب سريع",w2d:"أكمل طلبك في دقائق واختر ولايتك.",w3:"تواصل عبر واتساب",w3d:"أرسل طلبك أو استفسارك مباشرة.",
+testi:"آراء العملاء",tdemo:"محتوى تجريبي وهمي إلى حين توفر آراء حقيقية",t1:"“خدمة سهلة وواضحة.”",t2:"“اخترت ولايتي بسهولة.”",t3:"“التواصل عبر واتساب سريع.”",tn:"عميل (تجريبي)",
+news:"اشترك في النشرة",email:"بريدك الإلكتروني",subscribe:"اشتراك",thanks:"شكراً لاشتراكك",demoMode:"وضع تجريبي: لم يُحفظ شيء",cod:"طريقة الدفع: الدفع عند الاستلام فقط",
+loading:"جارٍ التحميل…",err:"تعذّر تحميل المنتجات.",retry:"إعادة المحاولة",nowa:"رقم واتساب غير مضبوط",st_new:"جديد",st_confirmed:"مؤكد",st_shipped:"تم الشحن",st_delivered:"تم التسليم",st_cancelled:"ملغى",sent:"تم تسجيل طلبك. أكمل الإرسال عبر واتساب"});
+Object.assign(T.fr,{h1:"<span>FUEL</span> YOUR PERFORMANCE",hp:"Boutique de nutrition sportive et compléments de musculation en Algérie. Choisissez, commandez, payez à la livraison.",shopnow:"Acheter maintenant",
+whey:"Whey protéine",creatine:"Créatine",gainer:"Mass gainers",amino:"Acides aminés",vitamins:"Vitamines et minéraux",preworkout:"Pré-workout",accessories:"Accessoires sportifs",
+best:"Meilleures ventes (échantillons)",search:"Rechercher un produit ou une marque",sn:"Nouveautés",sa:"Prix croissant",sd:"Prix décroissant",none:"Aucun produit",opt:"Saveur / taille",commune:"Commune",
+why:"Pourquoi nous",w1:"Paiement à la livraison",w1d:"Pas de paiement en ligne : vous payez à la réception.",w2:"Commande rapide",w2d:"Terminez votre commande en quelques minutes.",w3:"Contact WhatsApp",w3d:"Envoyez votre commande ou question directement.",
+testi:"Avis clients",tdemo:"Contenu fictif de démonstration, en attendant de vrais avis",t1:"« Service simple et clair. »",t2:"« J’ai choisi ma wilaya facilement. »",t3:"« Contact WhatsApp rapide. »",tn:"Client (démo)",
+news:"Newsletter",email:"Votre e-mail",subscribe:"S’inscrire",thanks:"Merci pour votre inscription",demoMode:"Mode démo : rien n’a été enregistré",cod:"Paiement : à la livraison uniquement",
+loading:"Chargement…",err:"Impossible de charger les produits.",retry:"Réessayer",nowa:"Numéro WhatsApp non configuré",st_new:"Nouvelle",st_confirmed:"Confirmée",st_shipped:"Expédiée",st_delivered:"Livrée",st_cancelled:"Annulée",sent:"Commande enregistrée. Terminez l’envoi via WhatsApp"});
+const WIL="أدرار|Adrar,الشلف|Chlef,الأغواط|Laghouat,أم البواقي|Oum El Bouaghi,باتنة|Batna,بجاية|Béjaïa,بسكرة|Biskra,بشار|Béchar,البليدة|Blida,البويرة|Bouira,تمنراست|Tamanrasset,تبسة|Tébessa,تلمسان|Tlemcen,تيارت|Tiaret,تيزي وزو|Tizi Ouzou,الجزائر|Alger,الجلفة|Djelfa,جيجل|Jijel,سطيف|Sétif,سعيدة|Saïda,سكيكدة|Skikda,سيدي بلعباس|Sidi Bel Abbès,عنابة|Annaba,قالمة|Guelma,قسنطينة|Constantine,المدية|Médéa,مستغانم|Mostaganem,المسيلة|M’Sila,معسكر|Mascara,ورقلة|Ouargla,وهران|Oran,البيض|El Bayadh,إليزي|Illizi,برج بوعريريج|Bordj Bou Arréridj,بومرداس|Boumerdès,الطارف|El Tarf,تندوف|Tindouf,تيسمسيلت|Tissemsilt,الوادي|El Oued,خنشلة|Khenchela,سوق أهراس|Souk Ahras,تيبازة|Tipaza,ميلة|Mila,عين الدفلى|Aïn Defla,النعامة|Naâma,عين تموشنت|Aïn Témouchent,غرداية|Ghardaïa,غليزان|Relizane,تيميمون|Timimoun,برج باجي مختار|Bordj Badji Mokhtar,أولاد جلال|Ouled Djellal,بني عباس|Béni Abbès,عين صالح|In Salah,عين قزام|In Guezzam,تقرت|Touggourt,جانت|Djanet,المغير|El M’Ghair,المنيعة|El Meniaa".split(",").map((s,i)=>{const[a,f]=s.split("|");return{n:String(i+1).padStart(2,"0"),ar:a,fr:f}});
+const DEF={products:[],
+cfg:{wa:"213777226068",fee:600,thr:15000,en:false,pw:""},orders:[]};
+let L=localStorage.getItem&&(()=>{try{return localStorage.getItem("pln_l")}catch(e){return null}})()||"ar";
+const ld=(k,d)=>{try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}};
+const sv=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+let S=SUPA_URL?JSON.parse(JSON.stringify(DEF)):(ld("pln_s",null)||JSON.parse(JSON.stringify(DEF)));if(!S.cfg.wa)S.cfg.wa=DEF.cfg.wa;if(SUPA_URL)S.products=[];let cart=ld("pln_c",{});let adm=false,tab="p",opt=ld("pln_o",{}),ready=!SUPA_URL,loadErr=false;
+async function load(){if(!SUPA_URL)return;try{const[p,q]=await Promise.all([API("/rest/v1/products?select=*&order=id"),API("/rest/v1/settings?select=*")]);S.products=p.map(mapP);q.forEach(x=>{S.cfg[x.key]=x.key=="en"?x.value=="true":(x.key=="fee"||x.key=="thr")?+x.value:x.value});loadErr=false}catch(e){console.error(e);loadErr=true}ready=true}
+const t=k=>T[L][k]||k,esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const nm=p=>p[L],ds=p=>p["d"+L],money=n=>Number(n).toLocaleString(L=="ar"?"ar-DZ-u-nu-latn":"fr-FR")+" "+t("dzd");
+const $=s=>document.querySelector(s),app=$("#app");
+const save=()=>{sv("pln_s",S);sv("pln_c",cart)};
+const media=p=>p.photo?`<img src="${p.photo}" alt="${esc(nm(p))}">`:CATS[p.cat]||"📦";
+function card(p){return`<div class="card"><a href="#p-${p.id}" class="img">${p.old>p.price?`<span class="tag">${t("offer")} −${Math.round(100-p.price/p.old*100)}%</span>`:""}${media(p)}</a><div class="info"><b>${esc(nm(p))}</b><div class="mut">${esc(p.brand||"")} · ${t(p.cat)}</div><div><span class="price">${money(p.price)}</span>${p.old>p.price?`<span class="old">${money(p.old)}</span>`:""}</div><div class="${p.stock>0?"ok":"no"} mut">${p.stock>0?t("inst"):t("out")}</div><div class="row"><a class="btn ghost" href="#p-${p.id}">${t("view")}</a><button class="btn" ${p.stock>0?"":"disabled"} onclick="${p.opts?`location.hash='p-${p.id}'`:`add(${p.id})`}">+</button></div></div></div>`}
+function add(id,q=1){const p=S.products.find(x=>x.id==id);if(!p||p.stock<1)return;cart[id]=Math.min((cart[id]||0)+q,p.stock);save();upd()}
+function upd(){$("#cc").textContent=Object.values(cart).reduce((a,b)=>a+b,0)}
+function home(){const o=S.products.filter(p=>p.old>p.price);return`<section class="hero"><h1>${t("h1")}</h1><p>${t("hp")}</p><a class="btn" href="#shop">${t("shopnow")}</a></section>
+<h2>${t("cats")}</h2><div class="cats">${Object.keys(CATS).map(c=>`<a class="cat" href="#shop-${c}"><i>${CATS[c]}</i>${t(c)}</a>`).join("")}</div>
+<h2>${t("offers")}</h2><div class="grid">${o.map(card).join("")}</div><h2>${t("best")}</h2><div class="grid">${S.products.slice(0,4).map(card).join("")}</div>${extra()}`}
+let qs="",srt="n",curc="";
+const flt=()=>{let l=S.products.filter(p=>(!curc||p.cat==curc)&&(nm(p)+" "+(p.brand||"")).toLowerCase().includes(qs.toLowerCase()));if(srt=="a")l.sort((a,b)=>a.price-b.price);if(srt=="d")l.sort((a,b)=>b.price-a.price);return l};
+const gr=()=>flt().map(card).join("")||`<p class="mut">${t("none")}</p>`;
+function rg(){$("#gr").innerHTML=gr()}
+function shop(c){curc=c||"";return`<h2>${c?t(c):t("all")}</h2><div class="tabs"><a class="btn ${c?"":"on"}" href="#shop">${t("all")}</a>${Object.keys(CATS).map(k=>`<a class="btn ${c==k?"on":""}" href="#shop-${k}">${t(k)}</a>`).join("")}</div><div class="row" style="margin-bottom:12px"><input style="flex:1;margin:0" placeholder="${t("search")}" value="${esc(qs)}" oninput="qs=this.value;rg()"><select style="width:auto;margin:0" onchange="srt=this.value;rg()">${[["n","sn"],["a","sa"],["d","sd"]].map(([v,k])=>`<option value="${v}" ${srt==v?"selected":""}>${t(k)}</option>`).join("")}</select></div><div class="grid" id="gr">${gr()}</div>`}
+function optsel(p){const o=(p.opts||"").split(",").map(x=>x.trim()).filter(Boolean);return o.length?`<label>${t("opt")}</label><select id="os">${o.map(x=>`<option ${opt[p.id]==x?"selected":""}>${esc(x)}</option>`).join("")}</select>`:""}
+function addo(id){const s=$("#os");if(s)opt[id]=s.value;sv("pln_o",opt);add(id);location.hash="cart"}
+function toast(m){const d=document.createElement("div");d.className="toast";d.textContent=m;document.body.appendChild(d);setTimeout(()=>d.remove(),3500)}
+function extra(){return`<h2>${t("why")}</h2><div class="cats">${[1,2,3].map(i=>`<div class="cat"><b>${t("w"+i)}</b><div class="mut">${t("w"+i+"d")}</div></div>`).join("")}</div><h2>${t("testi")}</h2><p class="mut">${t("tdemo")}</p><div class="cats">${[1,2,3].map(i=>`<div class="cat">${t("t"+i)}<div class="mut">— ${t("tn")}</div></div>`).join("")}</div><h2>${t("news")}</h2><div class="panel row"><input id="ne" type="email" placeholder="${t("email")}" style="flex:1;margin:0"><button class="btn" onclick="sub()">${t("subscribe")}</button></div>`}
+async function sub(){const e=$("#ne").value.trim();if(!/^\S+@\S+\.\S+$/.test(e)){toast(t("fill"));return}if(!SUPA_URL){toast(t("demoMode"));return}try{await API("/rest/v1/subscribers",{method:"POST",headers:{Prefer:"return=minimal"},body:JSON.stringify({email:e})});toast(t("thanks"))}catch(x){toast(/duplicate|unique/i.test(x.message)?t("thanks"):x.message)}}
+function ost(id,v){API("/rest/v1/orders?id=eq."+id,{method:"PATCH",body:JSON.stringify({status:v})}).then(()=>toast("✓")).catch(e=>toast(e.message))}
+function prod(id){const p=S.products.find(x=>x.id==id);if(!p)return shop();document.title=nm(p)+" | Power Lotfi Nutrition DZ";return`<h2>${esc(nm(p))}</h2><div class="two"><div class="card"><div class="img">${media(p)}</div></div><div class="panel"><div class="mut">${esc(p.brand||"")} · ${t(p.cat)}</div><p>${esc(ds(p))}</p>${optsel(p)}<div style="font-size:24px"><span class="price">${money(p.price)}</span>${p.old>p.price?`<span class="old">${money(p.old)}</span>`:""}</div><p class="${p.stock>0?"ok":"no"}">${p.stock>0?t("inst"):t("out")}</p><button class="btn" ${p.stock>0?"":"disabled"} onclick="addo(${p.id})">${t("add")}</button> <a class="btn ghost" href="#shop">${t("back")}</a></div></div>`}
+function calc(){let s=0;for(const id in cart){const p=S.products.find(x=>x.id==id);if(p)s+=p.price*cart[id]}const f=s==0||s>=S.cfg.thr?0:+S.cfg.fee;return{s,f,g:s+f}}
+function cartV(){const ids=Object.keys(cart).filter(i=>S.products.find(x=>x.id==i));if(!ids.length)return`<h2>${t("cart")}</h2><p class="mut">${t("empty")}</p>`;const c=calc();
+return`<h2>${t("cart")}</h2><div class="two"><div class="panel scroll"><table>${ids.map(i=>{const p=S.products.find(x=>x.id==i);return`<tr><td>${esc(nm(p))}${opt[i]?`<br><span class="mut">${esc(opt[i])}</span>`:""}</td><td class="qty"><button onclick="qt(${i},-1)">−</button> ${cart[i]} <button onclick="qt(${i},1)">+</button></td><td>${money(p.price*cart[i])}</td></tr>`}).join("")}</table><p class="row"><span>${t("total")}</span><b>${money(c.s)}</b></p><p class="row"><span>${t("ship")}</span><b>${c.f?money(c.f):t("free")}</b></p><p class="row" style="font-size:18px"><span>${t("grand")}</span><b>${money(c.g)}</b></p></div>
+<div class="panel"><label>${t("name")}</label><input id="fn" autocomplete="name"><label>${t("phone")}</label><input id="fp" type="tel" inputmode="tel" autocomplete="tel"><label>${t("wil")}</label><select id="fw"><option value="">${t("choose")}</option>${WIL.map(w=>`<option value="${w.n}">${w.n} - ${w[L]}</option>`).join("")}</select><label>${t("commune")}</label><input id="fc"><label>${t("addr")}</label><textarea id="fa" rows="2"></textarea><p class="mut">💵 ${t("cod")}</p>
+${S.cfg.en?"":`<p class="no">${t("off")}</p>`}<button id="ob" class="btn wa" style="width:100%" ${S.cfg.en?"":"disabled"} onclick="order()">${t("send")}</button><p class="mut" id="fm"></p></div></div>`}
+function qt(i,d){const p=S.products.find(x=>x.id==i);cart[i]=Math.max(0,Math.min((cart[i]||0)+d,p.stock));if(!cart[i])delete cart[i];save();upd();route()}
+async function order(){const n=$("#fn").value.trim(),p=$("#fp").value.trim(),w=$("#fw").value,cm=$("#fc").value.trim(),a=$("#fa").value.trim();if(!(n&&p&&w&&cm&&a)){toast(t("fill"));return}
+const c=calc(),wi=WIL.find(x=>x.n==w),items=Object.keys(cart).map(i=>{const q=S.products.find(x=>x.id==i);return{id:+i,name:q.fr+(opt[i]?" ("+opt[i]+")":""),qty:cart[i],price:q.price}});
+const b=$("#ob");b.disabled=true;b.textContent="…";
+if(SUPA_URL){try{await API("/rest/v1/rpc/place_order",{method:"POST",body:JSON.stringify({p_name:n,p_phone:p,p_wilaya:wi.n+" "+wi.fr,p_commune:cm,p_address:a,p_items:items.map(x=>({id:x.id,qty:x.qty,name:x.name}))})})}catch(e){toast("⚠ "+e.message);b.disabled=false;b.textContent=t("send");return}}
+else{S.orders.unshift({date:new Date().toLocaleString(),n,p,w:wi.fr,cm,a,items,total:c.g});for(const x of items){const q=S.products.find(y=>y.id==x.id);q.stock=Math.max(0,q.stock-x.qty)}}
+const msg=`🛒 *POWER LOTFI NUTRITION DZ*\n${n} - ${p}\n${wi.n} ${wi.fr}, ${cm}\n${a}\n\n`+items.map(x=>`• ${x.qty} × ${x.name} — ${x.price*x.qty} DZD`).join("\n")+`\n\n${t("ship")}: ${c.f} DZD\n*${t("grand")}: ${c.g} DZD*\n${t("cod")}`;
+cart={};opt={};sv("pln_o",opt);save();upd();toast(SUPA_URL?t("sent"):t("demoMode"));
+if(S.cfg.wa)window.open("https://wa.me/"+S.cfg.wa.replace(/\D/g,"")+"?text="+encodeURIComponent(msg),"_blank");else toast(t("nowa"));
+await load();route()}
+function adminV(){if(!adm)return`<h2>${t("admin")}</h2><div class="panel" style="max-width:340px"><label>Email</label><input id="ae" type="email"><label>${t("pass")}</label><input id="ap" type="password"><button class="btn" onclick="login()">${t("login")}</button></div>`;
+const tb=`<div class="tabs">${[["p","prods"],["o","orders"],["s","sets"]].map(([k,l])=>`<button class="btn ${tab==k?"on":""}" onclick="tab='${k}';route()">${t(l)}</button>`).join("")}</div>${SUPA_URL?"":`<p class="mut">${t("warn")}</p>`}`;
+if(tab=="o")return`<h2>${t("admin")}</h2>${tb}<div class="panel scroll">${S.orders.length?`<table>${S.orders.map(o=>`<tr><td>${esc(o.date)}</td><td>${esc(o.n)}<br>${esc(o.p)}</td><td>${esc(o.w)}, ${esc(o.cm||"")}<br>${esc(o.a)}</td><td>${o.items.map(i=>i.qty+"×"+esc(i.name)).join("<br>")}</td><td>${money(o.total)}</td><td>${o.id?`<select onchange="ost(${o.id},this.value)">${["new","confirmed","shipped","delivered","cancelled"].map(x=>`<option value="${x}" ${o.st==x?"selected":""}>${t("st_"+x)}</option>`).join("")}</select>`:""}</td></tr>`).join("")}</table>`:t("noord")}</div>`;
+if(tab=="s"){const c=S.cfg;return`<h2>${t("admin")}</h2>${tb}<div class="panel" style="max-width:420px"><label>${t("setwa")}</label><input id="c1" value="${esc(c.wa)}" placeholder="213XXXXXXXXX"><label>${t("fee")}</label><input id="c2" type="number" value="${c.fee}"><label>${t("thr")}</label><input id="c3" type="number" value="${c.thr}"><label><input id="c4" type="checkbox" style="width:auto" ${c.en?"checked":""}> ${t("en")}</label><label>${t("pw")}</label><input id="c5" type="password"><button class="btn" onclick="setc()">${t("save")}</button></div>`}
+return`<h2>${t("admin")}</h2>${tb}<div class="panel scroll"><table><tr><th>${t("prods")}</th><th>${t("price")}</th><th>${t("old")}</th><th>${t("stock")}</th><th>${t("img")}</th><th></th></tr>${S.products.map(p=>`<tr><td><input value="${esc(p.fr)}" onchange="ed(${p.id},'fr',this.value)"><input value="${esc(p.ar)}" onchange="ed(${p.id},'ar',this.value)"><select onchange="ed(${p.id},'cat',this.value)">${Object.keys(CATS).map(c=>`<option value="${c}" ${p.cat==c?"selected":""}>${t(c)}</option>`).join("")}</select><input placeholder="Brand" value="${esc(p.brand||"")}" onchange="ed(${p.id},'brand',this.value)"><input placeholder="Options: A, B" value="${esc(p.opts||"")}" onchange="ed(${p.id},'opts',this.value)"><input placeholder="Description FR" value="${esc(p.dfr)}" onchange="ed(${p.id},'dfr',this.value)"><input placeholder="الوصف" value="${esc(p.dar)}" onchange="ed(${p.id},'dar',this.value)"></td><td><input type="number" style="width:90px" value="${p.price}" onchange="ed(${p.id},'price',+this.value)"></td><td><input type="number" style="width:90px" value="${p.old}" onchange="ed(${p.id},'old',+this.value)"></td><td><input type="number" style="width:70px" value="${p.stock}" onchange="ed(${p.id},'stock',+this.value)"></td><td><input type="file" accept="image/*" style="width:110px" onchange="pic(${p.id},this)"></td><td><button class="btn ghost" onclick="dl(${p.id})">${t("del")}</button></td></tr>`).join("")}</table><p><button class="btn" onclick="np()">+ ${t("newp")}</button></p></div>`}
+async function login(){if(!SUPA_URL){adm=true;route();return}try{const r=await API("/auth/v1/token?grant_type=password",{method:"POST",body:JSON.stringify({email:$("#ae").value,password:$("#ap").value})});JWT=r.access_token;const o=await API("/rest/v1/orders?select=*&order=created_at.desc");S.orders=o.map(x=>({id:x.id,st:x.status,cm:x.commune,date:new Date(x.created_at).toLocaleString(),n:x.name,p:x.phone,w:x.wilaya,a:x.address,items:x.items,total:x.total}));adm=true;route()}catch(e){toast(e.message)}}
+function ed(id,k,v){S.products.find(p=>p.id==id)[k]=v;if(SUPA_URL)API("/rest/v1/products?id=eq."+id,{method:"PATCH",body:JSON.stringify({[COL[k]]:v})}).catch(e=>toast(e.message));else save()}
+function dl(id){if(SUPA_URL)API("/rest/v1/products?id=eq."+id,{method:"DELETE"}).catch(e=>toast(e.message));S.products=S.products.filter(p=>p.id!=id);delete cart[id];save();upd();route()}
+function np(){if(SUPA_URL)API("/rest/v1/products",{method:"POST",body:JSON.stringify({cat:"whey",name_ar:"منتج جديد",name_fr:"Nouveau produit",price:0,stock:0})}).then(r=>{S.products.push(mapP(r[0]));route()}).catch(e=>toast(e.message));else{S.products.push({id:Date.now()%1e9,cat:"whey",ar:"منتج جديد",fr:"Nouveau produit",dar:"",dfr:"",price:0,old:0,stock:0});save();route()}}
+function pic(id,el){const f=el.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{const im=new Image();im.onload=()=>{const k=Math.min(1,600/Math.max(im.width,im.height)),c=document.createElement("canvas");c.width=im.width*k;c.height=im.height*k;c.getContext("2d").drawImage(im,0,0,c.width,c.height);ed(id,"photo",c.toDataURL("image/jpeg",.8))};im.src=r.result};r.readAsDataURL(f)}
+function setc(){const c=S.cfg;c.wa=$("#c1").value.trim();c.fee=+$("#c2").value;c.thr=+$("#c3").value;c.en=$("#c4").checked;if(SUPA_URL)API("/rest/v1/settings",{method:"POST",headers:{Prefer:"resolution=merge-duplicates,return=minimal"},body:JSON.stringify([["wa",c.wa],["fee",c.fee],["thr",c.thr],["en",c.en]].map(([key,v])=>({key,value:String(v)})))}).catch(e=>toast(e.message));else{if($("#c5").value)c.pw=$("#c5").value;save()}route()}
+function route(){const h=location.hash.slice(1)||"home";document.title="Power Lotfi Nutrition DZ | "+t("shop");let v;
+if(h=="home")v=home();else if(h=="shop")v=shop();else if(h.startsWith("shop-"))v=shop(h.slice(5));else if(h.startsWith("p-"))v=prod(h.slice(2));else if(h=="cart")v=cartV();else if(h=="admin")v=adminV();else v=home();
+if(!ready)v=`<p class="mut" style="padding:60px;text-align:center">${t("loading")}</p>`;else if(loadErr&&h!="admin")v=`<div class="panel" style="margin:30px 0;text-align:center"><p class="no">${t("err")}</p><button class="btn" onclick="ready=false;route();load().then(route)">${t("retry")}</button></div>`;
+app.innerHTML=v;
+document.documentElement.lang=L;document.documentElement.dir=L=="ar"?"rtl":"ltr";
+document.querySelectorAll("[data-t]").forEach(e=>e.textContent=t(e.dataset.t));
+$("#demo").textContent=SUPA_URL?"":t("demo");$("#demo").style.display=SUPA_URL?"none":"";if($("#fcod"))$("#fcod").textContent="💵 "+t("cod");$("#lg").textContent=L=="ar"?"Français":"العربية";
+const w=S.cfg.wa?"https://wa.me/"+S.cfg.wa.replace(/\D/g,"")+"?text="+encodeURIComponent(t("wmsg")):"#cart";$("#wa").href=w;
+if(!S.cfg.wa)$("#wa").title="WhatsApp: "+t("setwa");upd()}
+$("#lg").onclick=()=>{L=L=="ar"?"fr":"ar";try{localStorage.setItem("pln_l",L)}catch(e){}route()};
+addEventListener("hashchange",()=>{route();scrollTo(0,0)});route();load().then(route);
+</script>
+</body>
+</html>
