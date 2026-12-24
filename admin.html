@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><title>إدارة المتجر</title>
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<style>
+body{margin:0 auto;background:#0b0b0c;color:#fff;font:16px system-ui,Tahoma,Arial;padding:12px;max-width:640px}
+h1{font-size:20px;border-inline-start:4px solid #e10600;padding-inline-start:8px}
+input,select,textarea{width:100%;box-sizing:border-box;background:#0e0e10;color:#fff;border:1px solid #2a2a2f;border-radius:8px;padding:11px;margin:4px 0 12px;font:inherit}
+label{font-size:13px;color:#a5a5ad}
+button{background:#e10600;color:#fff;border:0;border-radius:8px;padding:11px 16px;font:inherit;font-weight:700;cursor:pointer}
+.g{background:none;border:1px solid #2a2a2f}
+.c{background:#17171a;border:1px solid #2a2a2f;border-radius:12px;padding:14px;margin-bottom:12px}
+.r{display:flex;gap:8px;justify-content:space-between;align-items:center;flex-wrap:wrap}
+.t{display:flex;gap:8px;margin-bottom:14px}.t button{flex:1}
+.m{color:#a5a5ad;font-size:13px}
+#msg{position:fixed;top:10px;left:10px;right:10px;background:#fff;color:#000;padding:10px;border-radius:8px;font-weight:700;display:none;z-index:9;text-align:center}
+</style></head><body>
+<div id="msg"></div><h1>إدارة المتجر</h1><div id="app"></div>
+<script>
+const U="https://dejpfspyxwvojfmiacll.supabase.co",K="sb_publishable_FQmt6srI9KoLzMPXut3UyA_X1q5hPgR";
+let J=null,tab="p",P=[],O=[],C={},ed=null;
+const CT={whey:"واي بروتين",creatine:"الكرياتين",gainer:"زيادة الوزن",amino:"الأحماض الأمينية",vitamins:"الفيتامينات والمعادن",preworkout:"ما قبل التمرين",accessories:"إكسسوارات رياضية"};
+const ST={new:"جديد",confirmed:"مؤكد",shipped:"تم الشحن",delivered:"تم التسليم",cancelled:"ملغى"};
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const say=m=>{const e=$("#msg");e.textContent=m;e.style.display="block";setTimeout(()=>e.style.display="none",3000)};
+async function A(p,o={}){const r=await fetch(U+p,{...o,headers:{apikey:K,...(J?{Authorization:"Bearer "+J}:{}),"Content-Type":"application/json",Prefer:"return=representation",...(o.headers||{})}});const x=await r.text();if(!r.ok){let m=x;try{const j=JSON.parse(x);m=j.message||j.msg||x}catch(e){}throw new Error(m)}return x?JSON.parse(x):null}
+async function login(){try{const r=await A("/auth/v1/token?grant_type=password",{method:"POST",body:JSON.stringify({email:$("#e").value.trim(),password:$("#p").value})});J=r.access_token;try{sessionStorage.setItem("j",J)}catch(e){}await load();show()}catch(e){say("خطأ: "+e.message)}}
+async function load(){try{P=await A("/rest/v1/products?select=*&order=id");O=await A("/rest/v1/orders?select=*&order=created_at.desc");const s=await A("/rest/v1/settings?select=*");C={};s.forEach(x=>C[x.key]=x.value)}catch(e){J=null;try{sessionStorage.removeItem("j")}catch(x){}say("انتهت الجلسة، سجّل الدخول")}}
+function show(){const a=$("#app");if(!J){a.innerHTML=`<div class="c"><label>البريد الإلكتروني</label><input id="e" type="email"><label>كلمة المرور</label><input id="p" type="password"><button onclick="login()">دخول</button></div>`;return}
+const tb=`<div class="t">${[["p","المنتجات"],["o","الطلبات"],["s","الإعدادات"]].map(([k,l])=>`<button class="${tab==k?"":"g"}" onclick="tab='${k}';ed=null;show()">${l}</button>`).join("")}</div>`;
+a.innerHTML=tb+(tab=="p"?(ed!==null?form():plist()):tab=="o"?olist():sets())}
+const plist=()=>`<button onclick="ed=0;show()" style="width:100%;margin-bottom:12px">+ منتج جديد</button>`+(P.map(p=>`<div class="c"><div class="r"><b>${esc(p.name_ar||p.name_fr)}</b><span>${p.price} دج</span></div><div class="m">${CT[p.cat]||p.cat} · المخزون: ${p.stock}</div><div class="r" style="margin-top:10px"><button class="g" onclick="ed=${p.id};show()">تعديل</button></div></div>`).join("")||`<p class="m">لا توجد منتجات بعد</p>`);
+function form(){const p=ed?P.find(x=>x.id==ed):{cat:"whey",price:0,old_price:0,stock:0};const f=(id,l,v,t="text")=>`<label>${l}</label><input id="${id}" type="${t}" value="${esc(v)}">`;
+return`<div class="c">${f("fr","الاسم بالفرنسية",p.name_fr||"")}${f("ar","الاسم بالعربية",p.name_ar||"")}<label>القسم</label><select id="cat">${Object.keys(CT).map(k=>`<option value="${k}" ${p.cat==k?"selected":""}>${CT[k]}</option>`).join("")}</select>${f("br","الماركة",p.brand||"")}${f("op","النكهات / الأحجام (مفصولة بفاصلة)",p.options||"")}<label>الوصف بالفرنسية</label><textarea id="df" rows="3">${esc(p.desc_fr||"")}</textarea><label>الوصف بالعربية</label><textarea id="da" rows="3">${esc(p.desc_ar||"")}</textarea>${f("pr","السعر (دج)",p.price,"number")}${f("ol","السعر القديم (اختياري)",p.old_price||0,"number")}${f("st","المخزون",p.stock,"number")}<label>الصورة</label><input id="im" type="file" accept="image/*">${p.photo?`<p class="m">توجد صورة محفوظة (اختر صورة جديدة لاستبدالها)</p>`:""}<div class="r"><button onclick="save()">حفظ</button><button class="g" onclick="ed=null;show()">إلغاء</button>${ed?`<button class="g" onclick="del()">حذف</button>`:""}</div></div>`}
+function img(){return new Promise(res=>{const f=$("#im").files[0];if(!f)return res(null);const r=new FileReader();r.onload=()=>{const i=new Image();i.onload=()=>{const k=Math.min(1,600/Math.max(i.width,i.height)),c=document.createElement("canvas");c.width=i.width*k;c.height=i.height*k;c.getContext("2d").drawImage(i,0,0,c.width,c.height);res(c.toDataURL("image/jpeg",.8))};i.src=r.result};r.readAsDataURL(f)})}
+async function save(){const b={name_fr:$("#fr").value.trim(),name_ar:$("#ar").value.trim(),cat:$("#cat").value,brand:$("#br").value.trim(),options:$("#op").value.trim(),desc_fr:$("#df").value.trim(),desc_ar:$("#da").value.trim(),price:+$("#pr").value,old_price:+$("#ol").value||0,stock:+$("#st").value};if(!b.name_fr||!b.name_ar){say("أدخل الاسم بالعربية والفرنسية");return}
+try{const ph=await img();if(ph)b.photo=ph;if(ed)await A("/rest/v1/products?id=eq."+ed,{method:"PATCH",body:JSON.stringify(b)});else await A("/rest/v1/products",{method:"POST",body:JSON.stringify(b)});ed=null;await load();show();say("تم الحفظ ✓")}catch(e){say("خطأ: "+e.message)}}
+async function del(){if(!confirm("حذف هذا المنتج نهائياً؟"))return;try{await A("/rest/v1/products?id=eq."+ed,{method:"DELETE"});ed=null;await load();show();say("تم الحذف")}catch(e){say("خطأ: "+e.message)}}
+const olist=()=>O.map(o=>`<div class="c"><div class="r"><b>${esc(o.name)}</b><span>${o.total} دج</span></div><div class="m">${new Date(o.created_at).toLocaleString()}</div><p><a href="tel:${esc(o.phone)}" style="color:#fff">${esc(o.phone)}</a><br>${esc(o.wilaya)}، ${esc(o.commune||"")}<br>${esc(o.address)}</p><p class="m">${(o.items||[]).map(i=>i.qty+" × "+esc(i.name)).join("<br>")}</p><select onchange="ost(${o.id},this.value)">${Object.keys(ST).map(k=>`<option value="${k}" ${o.status==k?"selected":""}>${ST[k]}</option>`).join("")}</select></div>`).join("")||`<p class="m">لا توجد طلبات بعد</p>`;
+async function ost(id,v){try{await A("/rest/v1/orders?id=eq."+id,{method:"PATCH",body:JSON.stringify({status:v})});say("تم التحديث ✓")}catch(e){say("خطأ: "+e.message)}}
+const sets=()=>`<div class="c"><label>رقم واتساب (213XXXXXXXXX)</label><input id="wa" value="${esc(C.wa||"")}"><label>سعر التوصيل (دج)</label><input id="fee" type="number" value="${esc(C.fee||0)}"><label>حد التوصيل المجاني (دج)</label><input id="thr" type="number" value="${esc(C.thr||0)}"><label><input id="en" type="checkbox" style="width:auto" ${C.en=="true"?"checked":""}> تفعيل الطلبات (الدفع عند الاستلام)</label><br><br><button onclick="ss()">حفظ</button> <button class="g" onclick="out()">خروج</button></div>`;
+async function ss(){try{await A("/rest/v1/settings",{method:"POST",headers:{Prefer:"resolution=merge-duplicates,return=minimal"},body:JSON.stringify([["wa",$("#wa").value.trim()],["fee",$("#fee").value],["thr",$("#thr").value],["en",$("#en").checked]].map(([key,v])=>({key,value:String(v)})))});await load();show();say("تم الحفظ ✓")}catch(e){say("خطأ: "+e.message)}}
+function out(){J=null;try{sessionStorage.removeItem("j")}catch(e){}show()}
+try{J=sessionStorage.getItem("j")}catch(e){}
+(J?load():Promise.resolve()).then(show);
+</script></body></html>
