@@ -1,0 +1,46 @@
+body{background:radial-gradient(1100px 520px at 85% -8%,#e1060026,transparent 60%),#070708}
+header{background:#050506d9;backdrop-filter:blur(12px);border-bottom:1px solid #e1060077;box-shadow:0 6px 30px #e1060022}
+.logo{letter-spacing:1.5px}
+.btn{background:linear-gradient(135deg,#ff2a22,#c40500);box-shadow:0 6px 18px #e1060055;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-1px);box-shadow:0 10px 26px #e1060077}
+.btn.ghost{background:none;box-shadow:none}
+.btn.wa{background:linear-gradient(135deg,#25d366,#128c4a);box-shadow:0 6px 18px #25d36644}
+h2{text-transform:uppercase;letter-spacing:1px;font-weight:900}
+.hero2{text-align:center;padding:34px 0 8px}
+.hero2 h1{font-size:clamp(32px,9vw,72px);font-weight:900;letter-spacing:2px;line-height:1.05;margin:0;background:linear-gradient(180deg,#fff,#d2d2d8 55%,#ff2a22);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero2 p{color:#b9b9c0;max-width:560px;margin:12px auto 18px}
+.stage{position:relative;max-width:640px;margin:20px auto;border-radius:20px;overflow:hidden;border:1px solid #e1060066;box-shadow:0 20px 60px #e1060033;background:#050506;aspect-ratio:4/3}
+.stage svg,.stage img{display:block;width:100%;height:100%;object-fit:cover}
+.fl{transform-box:fill-box;transform-origin:50% 100%;animation:flick .9s ease-in-out infinite alternate}
+@keyframes flick{0%{transform:scaleY(.82) skewX(-3deg)}100%{transform:scaleY(1.14) skewX(3deg)}}
+.sp{animation:rise 2.2s linear infinite;opacity:0}
+@keyframes rise{0%{transform:translateY(0);opacity:0}15%{opacity:1}100%{transform:translateY(-230px);opacity:0}}
+@media(prefers-reduced-motion:reduce){.fl,.sp{animation:none}}
+.trust{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:18px 0}
+.trust div{background:linear-gradient(160deg,#17171a,#0e0e10);border:1px solid #2a2a2f;border-radius:12px;padding:12px;text-align:center;font-size:13px;font-weight:700}
+.trust i{display:block;font-style:normal;font-size:22px}
+.cats{grid-template-columns:repeat(auto-fit,minmax(130px,1fr))}
+.cat{background:linear-gradient(160deg,#1b1b1f,#0d0d0f);transition:transform .2s,border-color .2s,box-shadow .2s}
+.cat:hover{transform:translateY(-3px);border-color:#e10600;box-shadow:0 10px 28px #e1060033}
+.promo{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));margin:22px 0}
+.pb{position:relative;display:block;border-radius:16px;padding:22px;min-height:130px;overflow:hidden;background:linear-gradient(135deg,#1a0000,#e10600 150%);border:1px solid #e1060066}
+.pb b{display:block;font-size:26px;font-weight:900;line-height:1.1}.pb span{color:#ffd9d6;font-size:14px}
+.pb.wa2{background:linear-gradient(135deg,#06210f,#1fa855 150%);border-color:#1fa85566}
+.grid{grid-template-columns:repeat(2,1fr);gap:12px}
+@media(min-width:640px){.grid{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:980px){.grid{grid-template-columns:repeat(4,1fr);gap:16px}}
+.pc{background:linear-gradient(170deg,#18181c,#0d0d0f);border:1px solid #2a2a2f;border-radius:16px;overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s,border-color .2s}
+.pc:hover{transform:translateY(-4px);border-color:#e1060088;box-shadow:0 14px 34px #e1060033}
+.pimg{position:relative;aspect-ratio:1;display:grid;place-items:center;background:radial-gradient(circle at 50% 40%,#2a2a30,#0a0a0c 75%);overflow:hidden}
+.pimg img{width:100%;height:100%;object-fit:cover}
+.pimg .ph{font-size:64px;opacity:.9}
+.tag{position:absolute;top:10px;inset-inline-start:10px;background:linear-gradient(135deg,#ff2a22,#b30000);padding:3px 10px;border-radius:20px;font-weight:900;font-size:13px;z-index:1}
+.pinfo{padding:12px;display:flex;flex-direction:column;gap:5px;flex:1}
+.pbrand{color:#ff5b52;font-size:12px;font-weight:800;letter-spacing:1px;text-transform:uppercase;min-height:16px}
+.pname{font-weight:800;line-height:1.3}
+.pcat{color:var(--mut);font-size:12px}
+.pp{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin-top:2px}.pp .price{font-size:18px}.pp .old{margin:0}
+.prow{display:flex;gap:8px;margin-top:auto;padding-top:8px}
+.buy{flex:1;padding:10px 8px}
+.wab{display:grid;place-items:center;width:42px;border-radius:8px;background:linear-gradient(135deg,#25d366,#128c4a);font-size:18px}
+.stage-wrap,.hero2,.trust,.promo,.cats{content-visibility:auto}
