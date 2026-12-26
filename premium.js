@@ -51,3 +51,13 @@ ${sh("new")}<div class="grid">${nw.map(card).join("")||`<p class="mut">${t("none
 new MutationObserver(startHero).observe(document.getElementById("app"),{childList:true});
 route();startHero();
 })();
+Object.assign(T.ar,{send:"تأكيد الطلب",off:"الطلبات متوقفة مؤقتاً. تواصل معنا عبر واتساب.",okT:"تم استلام طلبك ✓",okP:"سنتصل بك على هاتفك لتأكيد الطلب والتوصيل. الدفع عند الاستلام."});
+Object.assign(T.fr,{send:"Confirmer la commande",off:"Commandes momentanément indisponibles. Contactez-nous via WhatsApp.",okT:"Commande reçue ✓",okP:"Nous vous appellerons pour confirmer la commande et la livraison. Paiement à la réception."});
+window.order=async()=>{const n=$("#fn").value.trim(),p=$("#fp").value.trim(),w=$("#fw").value,cm=$("#fc").value.trim(),a=$("#fa").value.trim();if(!(n&&p&&w&&cm&&a)){toast(t("fill"));return}
+const wi=WIL.find(x=>x.n==w),items=Object.keys(cart).map(i=>{const q=S.products.find(x=>x.id==i);return{id:+i,name:q.fr+(opt[i]?" ("+opt[i]+")":""),qty:cart[i]}});
+const b=$("#ob");b.disabled=true;b.textContent="…";
+try{const tot=await API("/rest/v1/rpc/place_order",{method:"POST",body:JSON.stringify({p_name:n,p_phone:p,p_wilaya:wi.n+" "+wi.fr,p_commune:cm,p_address:a,p_items:items})});
+cart={};opt={};sv("pln_o",opt);save();upd();await load();
+app.innerHTML=`<div class="panel" style="text-align:center;padding:36px 18px;margin:24px 0"><h2 style="border:0;padding:0">${t("okT")}</h2><p>${t("okP")}</p><p class="price" style="font-size:22px">${money(tot)}</p><a class="btn" href="#shop">${t("shop")}</a></div>`}
+catch(e){toast("⚠ "+e.message);b.disabled=false;b.textContent=t("send")}};
+route();
