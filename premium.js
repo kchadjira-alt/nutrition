@@ -61,3 +61,5 @@ cart={};opt={};sv("pln_o",opt);save();upd();await load();
 app.innerHTML=`<div class="panel" style="text-align:center;padding:36px 18px;margin:24px 0"><h2 style="border:0;padding:0">${t("okT")}</h2><p>${t("okP")}</p><p class="price" style="font-size:22px">${money(tot)}</p><a class="btn" href="#shop">${t("shop")}</a></div>`}
 catch(e){toast("⚠ "+e.message);b.disabled=false;b.textContent=t("send")}};
 route();
+window.extra=()=>`<div class="sh"><h2>${t("why")}</h2></div><div class="promo">${[1,2,3].map(i=>`<div class="pb"><b>${t("w"+i)}</b><span>${t("w"+i+"d")}</span></div>`).join("")}</div><div class="sh"><h2>${t("news")}</h2></div><div class="sbar"><input id="ne" type="email" placeholder="${t("email")}"><button class="btn" onclick="sub()">${t("subscribe")}</button></div>`;
+route();
